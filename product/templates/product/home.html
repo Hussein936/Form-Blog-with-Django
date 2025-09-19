@@ -1,0 +1,14 @@
+{%extends 'base.html'%} 
+{%block content%}
+<div>
+  <h2>Published Blogs</h2>
+  {% for blog in blogs %}
+  <h3>{{ blog.title }}</h3>
+  <p>{{ blog.description }}</p>
+  <p>{{ blog.article }}</p>
+  <hr />
+  {% empty %}
+  <p>No blogs published yet.</p>
+  {% endfor %}
+</div>
+{%endblock content%}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>DjangoForm</title>
+  </head>
+  <body>
+
+     <nav>
+        <a href="{% url 'home' %}">Home</a> |
+        <a href="{% url 'add_blog'%}">Add Blog</a>
+    </nav>
+    <hr>
+
+    {%block content%} 
+
+    {%endblock%}
+    
+     <footer>
+        <p>© 2025 CreHome</p>
+    </footer>
+
+  </body>
+</html>
